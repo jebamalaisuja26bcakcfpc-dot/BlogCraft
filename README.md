@@ -1,7 +1,7 @@
-# ShopEase – Online Shopping Application
+# BlogCraft – Blog Editor
 
 ## About the Project
-ShopEase is a modern online shopping application developed using React and Vite. It aims to provide users with a simple and user-friendly shopping experience.
+BlogCraft is an Blog Editor application developed using React and Vite. It aims to provide users with a simple and user-friendly shopping experience.
 
 ## Project Objectives
 - Create a user-friendly shopping interface.
