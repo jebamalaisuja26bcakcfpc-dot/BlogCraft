@@ -1,22 +1,18 @@
-\# ShopEase - Project Brief
+# BlogCraft – Project Brief
 
+**Project Name:** BlogCraft – Blog Editor Website
 
+**Target Users:** Students, young writers, bloggers and content creators who want to create, edit and manage blog posts.
 
-ShopEase is a modern online shopping platform for fashion, electronics, beauty and lifestyle products.
+**Feature 1: Blog Creation and Editing**
 
+Users can create new blog posts, write content, edit existing posts and save their work.
 
+**Feature 2: Post Management**
 
-Target buyers are college students, young professionals and everyday online shoppers.
+Users can view their blog posts, organise them, save drafts and publish completed posts.
 
+**Feature 3: User Profile and Post History**
 
-
-Feature 1: Smart product search with category browsing and sorting options.
-
-
-
-Feature 2: Wishlist and shopping cart to save and manage favourite products.
-
-
-
-Feature 3: Order tracking with delivery status and purchase history.
+Users can manage their profile information and view their previously created and published blog posts.
 
