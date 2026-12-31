@@ -7,7 +7,9 @@ BlogCraft is an Blog Editor application developed using React and Vite. BlogCraf
 - Create a user-friendly shopping interface.
 - Display products in an organized way.
 - Provide a simple and attractive design.
-- Build a responsive shopping application.
+- Create a user-friendly blogging interface.
+- Build a responsive blogging application.
+
 
 ## Technologies Used
 - React.js
