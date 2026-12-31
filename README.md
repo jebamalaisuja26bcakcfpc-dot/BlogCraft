@@ -1,7 +1,7 @@
 # BlogCraft – Blog Editor
 
 ## About the Project
-BlogCraft is an Blog Editor application developed using React and Vite. It aims to provide users with a simple and user-friendly shopping experience.
+BlogCraft is an Blog Editor application developed using React and Vite. BlogCraft is a blog editor application developed using React and Vite. It aims to provide users with a simple and user-friendly blogging experience.
 
 ## Project Objectives
 - Create a user-friendly shopping interface.
@@ -28,7 +28,7 @@ BlogCraft is an Blog Editor application developed using React and Vite. It aims 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/jebamalaisuja26bcakcfpc-dot/shopease.git
+   git clone https://github.com/jebamalaisuja26bcakcfpc-dot/BlogCraft.git
    ```
 
 2. Open the project folder:
