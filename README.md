@@ -33,7 +33,7 @@ BlogCraft is an Blog Editor application developed using React and Vite. It aims 
 
 2. Open the project folder:
    ```bash
-   cd shopease
+   cd BlogCraft
    ```
 
 3. Install dependencies:
