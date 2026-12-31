@@ -1,4 +1,4 @@
-# Logs
+# BlogCraft - Logs
 logs
 *.log
 npm-debug.log*
@@ -7,12 +7,15 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# BlogCraft - Dependencies
 node_modules
+
+# BlogCraft - Build Files
 dist
 dist-ssr
 *.local
 
-# Editor directories and files
+# BlogCraft - Editor Settings
 .vscode/*
 !.vscode/extensions.json
 .idea
